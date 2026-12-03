@@ -99,6 +99,8 @@ The following is a list of causal inference libraries, ordered by language and p
 
 - [scikit-uplift](https://github.com/maks-sh/scikit-uplift) - Basic meta-learner and uplift tools
 
+- [causal-automata](https://github.com/kazuyamagiwa/causal-automata) - GPU-accelerated causal discovery using synchronous cellular automata in JAX/XLA.
+
 
 
 ## <img width="24" src="img/icon/r.png"> R
