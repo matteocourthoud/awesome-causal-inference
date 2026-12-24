@@ -133,6 +133,7 @@ The following is a list of causal inference libraries, ordered by language and p
 
 - [pcalg](https://cran.r-project.org/web/packages/pcalg/index.html) - Causal structure learning and causal inference using DAGs
 
+- [metrodag](https://github.com/hdbt/metrodag) - Publication-ready causal DAGs with deterministic metro-map layouts [[Docs](https://hdbt.github.io/metrodag/)]
 
 
 ## <img width="24" src="img/icon/julia.png"> Julia
