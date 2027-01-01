@@ -99,7 +99,7 @@ The following is a list of causal inference libraries, ordered by language and p
 
 - [scikit-uplift](https://github.com/maks-sh/scikit-uplift) - Basic meta-learner and uplift tools
 
-
+- [healthcare-decision-intelligence](https://github.com/SabyasachiMS/healthcare-decision-intelligence) - Adaptive Bayesian MMM, cold-start targeting, partial-identification bounds, and adoption forecasting in Python [[Demo](https://sabyasachims.github.io/healthcare-decision-intelligence/)]
 
 ## <img width="24" src="img/icon/r.png"> R
 
